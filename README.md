@@ -1,13 +1,3 @@
-# Euler's Golden Pie — Beyond Madness Edition
+# Euler's Golden Pie has moved
 
-A cinematic, interactive GitHub Pages website for Euler's Golden Pie.
-
-## Deploy
-Upload every file and folder in this project to the root of the GitHub repository. Ensure GitHub Pages deploys from the correct branch/root directory.
-
-## Highlights
-- Playable live memory trial with scoring
-- 3D constant vault for π, e, and φ
-- Cinematic scroll choreography, custom cursor, particles, and responsive motion
-- Cinema mode, section radar, mobile layouts, and reduced-motion support
-- Existing EGP assets, videos, sitemap, and Google verification preserved
+The official site is now at https://eulers-golden-pie.mnemikon.workers.dev/
